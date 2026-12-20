@@ -137,7 +137,6 @@ world-settings:
     seed-ocean: 14357621
     seed-outpost: 165745296
     seed-endcity: 10387313
-    seed-slime: 987234911
     seed-nether: 30084232
     seed-mansion: 10387319
     seed-fossil: 14357921
@@ -145,9 +144,11 @@ world-settings:
     seed-ancientcity: 20083232
     seed-trailruins: 83469867
     seed-trialchambers: 94251327
+    seed-abandonedcamp: 91231127
     seed-buriedtreasure: 10387320
     seed-mineshaft: default
     seed-stronghold: default
+    seed-slime: 987234911
     hunger:
       jump-walk-exhaustion: 0.05
       jump-sprint-exhaustion: 0.2

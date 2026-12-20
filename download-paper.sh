@@ -3,7 +3,7 @@
 set -e
 echo 1000 > /proc/$$/oom_score_adj
 
-MC_VERSION=26.2
+MC_VERSION=26.3
 PAPER_BUILD=${*:-latest}
 
 API="https://fill.papermc.io/v3/projects/paper/versions/${MC_VERSION}/builds/${PAPER_BUILD}"
